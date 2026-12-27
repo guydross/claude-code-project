@@ -2,3 +2,5 @@ node_modules/
 .env*
 investment-package/src/out/
 investment-package/src/v*.html
+investment-package/brand-law-2026-12-27/src/out/
+investment-package/brand-law-2026-12-27/src/[1-5]-*.html
