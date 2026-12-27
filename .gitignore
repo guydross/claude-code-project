@@ -1,0 +1,4 @@
+node_modules/
+.env*
+investment-package/src/out/
+investment-package/src/v*.html
